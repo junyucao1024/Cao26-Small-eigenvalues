@@ -1,0 +1,24 @@
+Source: https://github.com/resolutionorg/hironaka
+Commit: 044d89c9455859446fc5e986667319f910e15f4b
+Intermediate port: https://github.com/junyucao1024/Li24-Uniform-Skoda-integrability/tree/e34be0c84cab85c050371a1969b6d7533286ceda/vendor/Hironaka
+License Apache-2.0 (see LICENSE).
+The original copyright and author notices are retained in the modules.
+The files in vendor/Hironaka are the project import closure of the following roots.
+Hironaka.Manifold.Snc.Monomial
+Hironaka.Resolution.Analytic.Wlo09.EmbeddedDesingularization
+Hironaka.Resolution.Analytic.Wlo09.FunctorialPrincipalization
+
+upstream.json records SHA-256 hashes of the original UTF-8 source files
+and marks changes for Lean and Mathlib 4.37.1. Build with the enclosing project's Lake configuration.
+
+Hironaka/Scheme/Resolution/Defs.lean omits two unused algebraic
+resolution predicates and their projective bundle import.
+
+Changes to the Li24 port in SmallEigenvalues
+Hironaka/Resolution/Analytic/Wlo09/PullbackFibre.lean imports the open
+restriction and local diffeomorphism congruence lemmas from
+TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset.
+Hironaka/Resolution/Analytic/Wlo09/GlobalObjects.lean imports
+Ideal.map_finset_prod from TauCeti.RingTheory.Ideal.Maps.
+The duplicate definitions are removed. See ../lake/SOURCE.txt for
+the pinned source and ../sources.json for per-file hashes.

@@ -1,0 +1,14 @@
+Source: https://github.com/MingchenXia/pshd-lean
+Commit: 0f659d78f788b34592f4df1d951174ecdc3d88e4
+Upstream license: Apache-2.0 (see LICENSE)
+Upstream toolchain: leanprover/lean4:v4.33.1
+Upstream mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Downstream toolchain: leanprover/lean4:v4.37.1
+Downstream mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+The PshLines modules come from PshLines in the pinned source tree. They
+were adapted in Li24. The port changes imports,
+visibility, module headers and proofs. See ../sources.json for every exact
+path and SHA-256 digest. The upstream digests are in ../upstream.json.
+
+Li24 reference: https://github.com/junyucao1024/Li24-Uniform-Skoda-integrability/tree/e34be0c84cab85c050371a1969b6d7533286ceda

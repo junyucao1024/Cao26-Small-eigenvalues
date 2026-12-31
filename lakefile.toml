@@ -1,0 +1,63 @@
+name = "SmallEigenvalues"
+version = "0.1.0"
+defaultTargets = ["SmallEigenvalues", "Solution", "Challenge"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "a02847bdf0813dc023556012e50e2688e974750e"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
+
+[[lean_lib]]
+name = "SmallEigenvalues"
+# Build the proof library and the separate argument used by the dependency audit.
+globs = ["SmallEigenvalues", "SmallEigenvalues.Lower.InducedVolume"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "UniformSkoda"
+srcDir = "vendor"
+globs = ["UniformSkoda.+"]
+
+[[lean_lib]]
+name = "PshLines"
+srcDir = "vendor"
+globs = ["PshLines.+"]
+
+[[lean_lib]]
+name = "OAI"
+srcDir = "vendor"
+globs = ["OAI.+"]
+
+[[lean_lib]]
+name = "Hironaka"
+srcDir = "vendor"
+globs = ["Hironaka.+"]
+leanOptions = { relaxedAutoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CalabiYau"
+srcDir = "vendor"
+globs = ["CalabiYau.+"]
+leanOptions = { maxSynthPendingDepth = 3, pp.unicode.fun = true }
+
+[[lean_lib]]
+name = "Comparator"
+srcDir = "vendor"
+roots = ["Comparator.Assembly"]
+globs = ["Comparator.+"]
+leanOptions = { maxSynthPendingDepth = 3, pp.unicode.fun = true }
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = { warningAsError = true }

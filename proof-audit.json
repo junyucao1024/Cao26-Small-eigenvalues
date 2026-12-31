@@ -1,0 +1,1477 @@
+{
+  "toolchain": "leanprover/lean4:v4.37.1",
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "TauCeti": "a02847bdf0813dc023556012e50e2688e974750e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "sources_sha256": "af1279c8b91fa115a9fd3c68949610c5709d370fc4989ba1690c0e5395ddece7",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "comparator_targets": [
+    "SmallEigenvalues.uniform_integrability",
+    "SmallEigenvalues.small_eigenvalues_snc",
+    "SmallEigenvalues.normalization_count",
+    "SmallEigenvalues.fibre_spectrum",
+    "SmallEigenvalues.small_eigenvalues_lower",
+    "SmallEigenvalues.small_eigenvalues_upper",
+    "SmallEigenvalues.small_eigenvalues",
+    "SmallEigenvalues.normalization_comparison",
+    "SmallEigenvalues.normalization_reduced",
+    "SmallEigenvalues.small_eigenvalues_of_reducible",
+    "SmallEigenvalues.fibre_volume",
+    "SmallEigenvalues.uniform_integrability_general",
+    "SmallEigenvalues.poincare",
+    "SmallEigenvalues.poincare_bounds",
+    "SmallEigenvalues.green_function",
+    "SmallEigenvalues.uniform_sobolev",
+    "SmallEigenvalues.uniform_moser",
+    "SmallEigenvalues.uniform_spectral_gap",
+    "SmallEigenvalues.green_split",
+    "SmallEigenvalues.green_lower",
+    "SmallEigenvalues.psh_mean",
+    "SmallEigenvalues.poisson_estimate",
+    "SmallEigenvalues.green_lower_via_poisson",
+    "SmallEigenvalues.vanishing_spectrum",
+    "SmallEigenvalues.uniform_poincare",
+    "SmallEigenvalues.uniform_green",
+    "SmallEigenvalues.uniform_psh_mean",
+    "SmallEigenvalues.uniform_poisson",
+    "SmallEigenvalues.poisson_sharp",
+    "SmallEigenvalues.green_sharp"
+  ],
+  "theorems": {
+    "SmallEigenvalues.uniform_integrability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.lower_snc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.upper_snc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.bounds_snc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.upper_semistable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.lower_semistable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.bounds_semistable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.rescaled_skoda_semistable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.small_eigenvalues_snc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.small_eigenvalues_semistable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.normalization_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.fibre_spectrum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.small_eigenvalues_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.small_eigenvalues_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.small_eigenvalues": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.normalization_comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.normalization_reduced": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.small_eigenvalues_of_reducible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.fibre_volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_integrability_general": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.poincare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.poincare_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.green_function": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_sobolev": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_moser": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_spectral_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.green_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.green_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.green_lower_via_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.psh_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.psh_mean_via_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.poisson_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.vanishing_spectrum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_poincare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_green": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_psh_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.uniform_poisson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.poisson_sharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SmallEigenvalues.green_sharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "proof_checks": {
+    "SmallEigenvalues.uniform_integrability": {
+      "body_local_count": 1233,
+      "count": 68199,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.rescaled_skoda_snc",
+        "SmallEigenvalues.Scale.graph_det_bounds",
+        "SmallEigenvalues.Scale.det_graph",
+        "SmallEigenvalues.Scale.weight_bounds",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.weight_ratio",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.induced_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.Scale.change_variables",
+        "SmallEigenvalues.Scale.relative_estimate"
+      ]
+    },
+    "SmallEigenvalues.lower_snc": {
+      "body_local_count": 9358,
+      "count": 84090,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction",
+        "SmallEigenvalues.Scale.graph_det_bounds",
+        "SmallEigenvalues.Scale.det_graph",
+        "SmallEigenvalues.Scale.weight_bounds",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.weight_ratio",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.induced_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.Scale.change_variables",
+        "SmallEigenvalues.Scale.relative_estimate"
+      ]
+    },
+    "SmallEigenvalues.upper_snc": {
+      "body_local_count": 4317,
+      "count": 75083,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Upper.Flow.horizontal_change",
+        "SmallEigenvalues.Upper.Flow.denominator_bounds",
+        "SmallEigenvalues.Upper.Flow.DualBound.difference",
+        "SmallEigenvalues.Upper.Flow.base_lower",
+        "SmallEigenvalues.Upper.Flow.horizontal_bounds",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.Orbit.unique",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Upper.Flow.Flows.injective",
+        "SmallEigenvalues.Upper.Flow.Flows.project",
+        "SmallEigenvalues.Upper.Flow.Motion.push_bound",
+        "SmallEigenvalues.Upper.Flow.eventually_motion",
+        "SmallEigenvalues.Upper.Flow.regular_preimage",
+        "SmallEigenvalues.Upper.Cover.gradient",
+        "SmallEigenvalues.Upper.Cover.trial_disjoint",
+        "SmallEigenvalues.Upper.Cover.eventually_energy",
+        "SmallEigenvalues.Upper.Cover.mass",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.Upper.upper_of_disjoint",
+        "SmallEigenvalues.upper_from_flow"
+      ]
+    },
+    "SmallEigenvalues.bounds_snc": {
+      "body_local_count": 9960,
+      "count": 85623,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.lower_snc",
+        "SmallEigenvalues.upper_snc"
+      ]
+    },
+    "SmallEigenvalues.upper_semistable": {
+      "body_local_count": 4446,
+      "count": 75382,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Semipositive.integral_pos_iff",
+        "SmallEigenvalues.Semipositive.positive_of_density",
+        "SmallEigenvalues.Semipositive.regular_of_density",
+        "SmallEigenvalues.Semipositive.eventually_dominated",
+        "SmallEigenvalues.Semi.energy_pointwise",
+        "SmallEigenvalues.Semi.mass_le_pair",
+        "SmallEigenvalues.Semipositive.mass",
+        "SmallEigenvalues.Semipositive.energy",
+        "SmallEigenvalues.Upper.Flow.horizontal_change",
+        "SmallEigenvalues.Upper.Flow.denominator_bounds",
+        "SmallEigenvalues.Upper.Flow.DualBound.difference",
+        "SmallEigenvalues.Upper.Flow.base_lower",
+        "SmallEigenvalues.Upper.Flow.horizontal_bounds",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.Orbit.unique",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Upper.Flow.Flows.injective",
+        "SmallEigenvalues.Upper.Flow.Flows.project",
+        "SmallEigenvalues.Upper.Flow.Motion.push_bound",
+        "SmallEigenvalues.Upper.Flow.eventually_motion",
+        "SmallEigenvalues.Upper.Flow.regular_preimage",
+        "SmallEigenvalues.Upper.Cover.gradient",
+        "SmallEigenvalues.Upper.Cover.trial_disjoint",
+        "SmallEigenvalues.Upper.Cover.eventually_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.Upper.upper_of_disjoint",
+        "SmallEigenvalues.upper_from_flow"
+      ]
+    },
+    "SmallEigenvalues.lower_semistable": {
+      "body_local_count": 9625,
+      "count": 84447,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction",
+        "SmallEigenvalues.Semipositive.volume_lower",
+        "SmallEigenvalues.Semi.Dominated.moment",
+        "SmallEigenvalues.Scale.graph_det_bounds",
+        "SmallEigenvalues.Scale.det_graph",
+        "SmallEigenvalues.Scale.weight_bounds",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.weight_ratio",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.induced_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.Scale.change_variables",
+        "SmallEigenvalues.Scale.relative_estimate"
+      ]
+    },
+    "SmallEigenvalues.bounds_semistable": {
+      "body_local_count": 10082,
+      "count": 85762,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.lower_semistable",
+        "SmallEigenvalues.upper_semistable"
+      ]
+    },
+    "SmallEigenvalues.rescaled_skoda_semistable": {
+      "body_local_count": 1773,
+      "count": 70000,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Semipositive.background_moment",
+        "SmallEigenvalues.Semi.Dominated.normalized_le",
+        "SmallEigenvalues.Scale.graph_det_bounds",
+        "SmallEigenvalues.Scale.det_graph",
+        "SmallEigenvalues.Scale.weight_bounds",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.weight_ratio",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.induced_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.Scale.change_variables",
+        "SmallEigenvalues.Scale.relative_estimate"
+      ]
+    },
+    "SmallEigenvalues.small_eigenvalues_snc": {
+      "body_local_count": 10031,
+      "count": 85698,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.bounds_snc",
+        "SmallEigenvalues.Realizes.frequency_eq",
+        "SmallEigenvalues.Realizes.wave_iff",
+        "SmallEigenvalues.Spectral.threshold_eq",
+        "SmallEigenvalues.Realizes.pull_potential",
+        "SmallEigenvalues.Scale.graph_det_bounds",
+        "SmallEigenvalues.Scale.det_graph",
+        "SmallEigenvalues.Scale.weight_bounds",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.weight_ratio",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.induced_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.Scale.change_variables",
+        "SmallEigenvalues.Scale.relative_estimate",
+        "SmallEigenvalues.Upper.Flow.horizontal_change",
+        "SmallEigenvalues.Upper.Flow.denominator_bounds",
+        "SmallEigenvalues.Upper.Flow.DualBound.difference",
+        "SmallEigenvalues.Upper.Flow.base_lower",
+        "SmallEigenvalues.Upper.Flow.horizontal_bounds",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.Orbit.unique",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Upper.Flow.Flows.injective",
+        "SmallEigenvalues.Upper.Flow.Flows.project",
+        "SmallEigenvalues.Upper.Flow.Motion.push_bound",
+        "SmallEigenvalues.Upper.Flow.eventually_motion",
+        "SmallEigenvalues.Upper.Flow.regular_preimage",
+        "SmallEigenvalues.Upper.Cover.gradient",
+        "SmallEigenvalues.Upper.Cover.trial_disjoint",
+        "SmallEigenvalues.Upper.Cover.eventually_energy",
+        "SmallEigenvalues.Upper.Cover.mass",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.Upper.upper_of_disjoint",
+        "SmallEigenvalues.upper_from_flow"
+      ]
+    },
+    "SmallEigenvalues.small_eigenvalues_semistable": {
+      "body_local_count": 10125,
+      "count": 85807,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.bounds_semistable",
+        "SmallEigenvalues.Realizes.frequency_eq",
+        "SmallEigenvalues.Realizes.wave_iff",
+        "SmallEigenvalues.Spectral.threshold_eq",
+        "SmallEigenvalues.Realizes.pull_potential",
+        "SmallEigenvalues.Scale.graph_det_bounds",
+        "SmallEigenvalues.Scale.det_graph",
+        "SmallEigenvalues.Scale.weight_bounds",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.weight_ratio",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.induced_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.Scale.change_variables",
+        "SmallEigenvalues.Scale.relative_estimate",
+        "SmallEigenvalues.Upper.Flow.horizontal_change",
+        "SmallEigenvalues.Upper.Flow.denominator_bounds",
+        "SmallEigenvalues.Upper.Flow.DualBound.difference",
+        "SmallEigenvalues.Upper.Flow.base_lower",
+        "SmallEigenvalues.Upper.Flow.horizontal_bounds",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.Orbit.unique",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Upper.Flow.Flows.injective",
+        "SmallEigenvalues.Upper.Flow.Flows.project",
+        "SmallEigenvalues.Upper.Flow.Motion.push_bound",
+        "SmallEigenvalues.Upper.Flow.eventually_motion",
+        "SmallEigenvalues.Upper.Flow.regular_preimage",
+        "SmallEigenvalues.Upper.Cover.gradient",
+        "SmallEigenvalues.Upper.Cover.trial_disjoint",
+        "SmallEigenvalues.Upper.Cover.eventually_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.Upper.upper_of_disjoint",
+        "SmallEigenvalues.upper_from_flow"
+      ]
+    },
+    "SmallEigenvalues.normalization_count": {
+      "body_local_count": 10377,
+      "count": 87760,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Degeneration.unique_localPower",
+        "SmallEigenvalues.Degeneration.resolve",
+        "AnalyticManifold.exists_functorial_principalization",
+        "SmallEigenvalues.Degeneration.degree_pos",
+        "SmallEigenvalues.Degeneration.multiplicity_spec",
+        "SmallEigenvalues.Resolved.graph_noetherian",
+        "SmallEigenvalues.Resolved.graph_surjective",
+        "SmallEigenvalues.Resolved.projection_range",
+        "SmallEigenvalues.Analytic.bounded_extension"
+      ]
+    },
+    "SmallEigenvalues.fibre_spectrum": {
+      "body_local_count": 3398,
+      "count": 70990,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Box.of_surjective",
+        "SmallEigenvalues.Degeneration.spectrum",
+        "SmallEigenvalues.Realizes.frequency_eq",
+        "SmallEigenvalues.Realizes.wave_iff",
+        "SmallEigenvalues.Spectral.threshold_eq",
+        "SmallEigenvalues.Realizes.pull_potential"
+      ]
+    },
+    "SmallEigenvalues.small_eigenvalues_lower": {
+      "body_local_count": 19336,
+      "count": 113374,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Degeneration.resolve",
+        "AnalyticManifold.exists_functorial_principalization",
+        "SmallEigenvalues.Realizes.frequency_eq",
+        "SmallEigenvalues.Realizes.wave_iff",
+        "SmallEigenvalues.Spectral.threshold_eq",
+        "SmallEigenvalues.Realizes.pull_potential",
+        "SmallEigenvalues.Degeneration.lower_eventually",
+        "SmallEigenvalues.Resolved.skoda",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Resolved.chart_skoda",
+        "SmallEigenvalues.ProductGraph.jacobian_bound",
+        "SmallEigenvalues.Scale.model_average",
+        "SmallEigenvalues.Scale.model_ratio",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.MetricFibre.lower",
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction"
+      ]
+    },
+    "SmallEigenvalues.small_eigenvalues_upper": {
+      "body_local_count": 14613,
+      "count": 104892,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Degeneration.resolve",
+        "AnalyticManifold.exists_functorial_principalization",
+        "SmallEigenvalues.Realizes.frequency_eq",
+        "SmallEigenvalues.Realizes.wave_iff",
+        "SmallEigenvalues.Spectral.threshold_eq",
+        "SmallEigenvalues.Realizes.pull_potential",
+        "SmallEigenvalues.Degeneration.degree_pos",
+        "SmallEigenvalues.Degeneration.multiplicity_spec",
+        "SmallEigenvalues.Resolved.graph_noetherian",
+        "SmallEigenvalues.Resolved.graph_surjective",
+        "SmallEigenvalues.Resolved.projection_range",
+        "SmallEigenvalues.Analytic.bounded_extension",
+        "SmallEigenvalues.Degeneration.upper_eventually",
+        "SmallEigenvalues.Resolved.select_normalized",
+        "SmallEigenvalues.Resolved.projection_open",
+        "SmallEigenvalues.Resolved.upper_from_flow",
+        "SmallEigenvalues.Resolved.choose_panels",
+        "SmallEigenvalues.Transport.Atlas.dual_positive",
+        "SmallEigenvalues.Transport.Atlas.horizontal_change",
+        "SmallEigenvalues.Transport.Atlas.horizontal_bounds",
+        "SmallEigenvalues.Transport.Atlas.Orbit.unique",
+        "SmallEigenvalues.Transport.Atlas.Flows.injective",
+        "SmallEigenvalues.Transport.Atlas.Flows.project",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.eventually_timeMap",
+        "SmallEigenvalues.Upper.Flow.TimeMap.back_bound",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Transport.Panel.eventually_motion",
+        "SmallEigenvalues.Transport.Panel.gradient_bound",
+        "SmallEigenvalues.Upper.Flow.displacement_time",
+        "SmallEigenvalues.Retraction.backward_differential",
+        "SmallEigenvalues.Retraction.transfer_close",
+        "SmallEigenvalues.Retraction.graph_close",
+        "SmallEigenvalues.Retraction.inverse_estimate",
+        "SmallEigenvalues.Retraction.compare_frame",
+        "SmallEigenvalues.Retraction.det_variation",
+        "SmallEigenvalues.Retraction.integral_error",
+        "SmallEigenvalues.Retraction.volume_change",
+        "SmallEigenvalues.Retraction.energy_change",
+        "SmallEigenvalues.Retraction.transfer_integral",
+        "SmallEigenvalues.Retraction.cutoff_energy",
+        "SmallEigenvalues.Resolved.transfer_germ",
+        "SmallEigenvalues.Resolved.test_transfer",
+        "SmallEigenvalues.Resolved.retracted_energy",
+        "SmallEigenvalues.Resolved.retracted_volume",
+        "SmallEigenvalues.Resolved.positive_ball",
+        "SmallEigenvalues.Resolved.central_cost_bound",
+        "SmallEigenvalues.Transport.Panel.plateau",
+        "SmallEigenvalues.Resolved.trial_mass",
+        "SmallEigenvalues.Resolved.trial_disjoint",
+        "SmallEigenvalues.Resolved.trial_smooth",
+        "SmallEigenvalues.Resolved.panel_energy",
+        "SmallEigenvalues.Resolved.eventually_trial_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.upper_uniform"
+      ]
+    },
+    "SmallEigenvalues.small_eigenvalues": {
+      "body_local_count": 20314,
+      "count": 114971,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Degeneration.extend_bounds",
+        "SmallEigenvalues.Degeneration.regular_bounds",
+        "SmallEigenvalues.fibre_spectrum",
+        "SmallEigenvalues.Degeneration.resolve",
+        "AnalyticManifold.exists_functorial_principalization",
+        "SmallEigenvalues.Realizes.frequency_eq",
+        "SmallEigenvalues.Realizes.wave_iff",
+        "SmallEigenvalues.Spectral.threshold_eq",
+        "SmallEigenvalues.Realizes.pull_potential",
+        "SmallEigenvalues.Degeneration.degree_pos",
+        "SmallEigenvalues.Degeneration.multiplicity_spec",
+        "SmallEigenvalues.Resolved.graph_noetherian",
+        "SmallEigenvalues.Resolved.graph_surjective",
+        "SmallEigenvalues.Resolved.projection_range",
+        "SmallEigenvalues.Analytic.bounded_extension",
+        "SmallEigenvalues.Degeneration.upper_eventually",
+        "SmallEigenvalues.Resolved.select_normalized",
+        "SmallEigenvalues.Resolved.projection_open",
+        "SmallEigenvalues.Resolved.upper_from_flow",
+        "SmallEigenvalues.Resolved.choose_panels",
+        "SmallEigenvalues.Transport.Atlas.dual_positive",
+        "SmallEigenvalues.Transport.Atlas.horizontal_change",
+        "SmallEigenvalues.Transport.Atlas.horizontal_bounds",
+        "SmallEigenvalues.Transport.Atlas.Orbit.unique",
+        "SmallEigenvalues.Transport.Atlas.Flows.injective",
+        "SmallEigenvalues.Transport.Atlas.Flows.project",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.eventually_timeMap",
+        "SmallEigenvalues.Upper.Flow.TimeMap.back_bound",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Transport.Panel.eventually_motion",
+        "SmallEigenvalues.Transport.Panel.gradient_bound",
+        "SmallEigenvalues.Upper.Flow.displacement_time",
+        "SmallEigenvalues.Retraction.backward_differential",
+        "SmallEigenvalues.Retraction.transfer_close",
+        "SmallEigenvalues.Retraction.graph_close",
+        "SmallEigenvalues.Retraction.inverse_estimate",
+        "SmallEigenvalues.Retraction.compare_frame",
+        "SmallEigenvalues.Retraction.det_variation",
+        "SmallEigenvalues.Retraction.integral_error",
+        "SmallEigenvalues.Retraction.volume_change",
+        "SmallEigenvalues.Retraction.energy_change",
+        "SmallEigenvalues.Retraction.transfer_integral",
+        "SmallEigenvalues.Retraction.cutoff_energy",
+        "SmallEigenvalues.Resolved.transfer_germ",
+        "SmallEigenvalues.Resolved.test_transfer",
+        "SmallEigenvalues.Resolved.retracted_energy",
+        "SmallEigenvalues.Resolved.retracted_volume",
+        "SmallEigenvalues.Resolved.positive_ball",
+        "SmallEigenvalues.Resolved.central_cost_bound",
+        "SmallEigenvalues.Transport.Panel.plateau",
+        "SmallEigenvalues.Resolved.trial_mass",
+        "SmallEigenvalues.Resolved.trial_disjoint",
+        "SmallEigenvalues.Resolved.trial_smooth",
+        "SmallEigenvalues.Resolved.panel_energy",
+        "SmallEigenvalues.Resolved.eventually_trial_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.upper_uniform",
+        "SmallEigenvalues.Degeneration.lower_eventually",
+        "SmallEigenvalues.Resolved.skoda",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Resolved.chart_skoda",
+        "SmallEigenvalues.ProductGraph.jacobian_bound",
+        "SmallEigenvalues.Scale.model_average",
+        "SmallEigenvalues.Scale.model_ratio",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.MetricFibre.lower",
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction"
+      ]
+    },
+    "SmallEigenvalues.normalization_comparison": {
+      "body_local_count": 10419,
+      "count": 87906,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Resolved.component_count",
+        "SmallEigenvalues.Resolved.rotation_of_subset",
+        "SmallEigenvalues.Central.upstairsAnalytic.image",
+        "SmallEigenvalues.Central.Point.indicator",
+        "SmallEigenvalues.Central.Section.eliminate"
+      ]
+    },
+    "SmallEigenvalues.normalization_reduced": {
+      "body_local_count": 10420,
+      "count": 87907,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.normalization_comparison",
+        "SmallEigenvalues.Resolved.component_count",
+        "SmallEigenvalues.Resolved.rotation_of_subset",
+        "SmallEigenvalues.Central.upstairsAnalytic.image",
+        "SmallEigenvalues.Central.Point.indicator",
+        "SmallEigenvalues.Central.Section.eliminate"
+      ]
+    },
+    "SmallEigenvalues.small_eigenvalues_of_reducible": {
+      "body_local_count": 20346,
+      "count": 115121,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Resolved.component_count",
+        "SmallEigenvalues.Resolved.rotation_of_subset",
+        "SmallEigenvalues.Central.upstairsAnalytic.image",
+        "SmallEigenvalues.Central.Point.indicator",
+        "SmallEigenvalues.Central.Section.eliminate",
+        "SmallEigenvalues.Degeneration.upper_eventually",
+        "SmallEigenvalues.Resolved.select_normalized",
+        "SmallEigenvalues.Resolved.projection_open",
+        "SmallEigenvalues.Resolved.upper_from_flow",
+        "SmallEigenvalues.Resolved.choose_panels",
+        "SmallEigenvalues.Transport.Atlas.dual_positive",
+        "SmallEigenvalues.Transport.Atlas.horizontal_change",
+        "SmallEigenvalues.Transport.Atlas.horizontal_bounds",
+        "SmallEigenvalues.Transport.Atlas.Orbit.unique",
+        "SmallEigenvalues.Transport.Atlas.Flows.injective",
+        "SmallEigenvalues.Transport.Atlas.Flows.project",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.eventually_timeMap",
+        "SmallEigenvalues.Upper.Flow.TimeMap.back_bound",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Transport.Panel.eventually_motion",
+        "SmallEigenvalues.Transport.Panel.gradient_bound",
+        "SmallEigenvalues.Upper.Flow.displacement_time",
+        "SmallEigenvalues.Retraction.backward_differential",
+        "SmallEigenvalues.Retraction.transfer_close",
+        "SmallEigenvalues.Retraction.graph_close",
+        "SmallEigenvalues.Retraction.inverse_estimate",
+        "SmallEigenvalues.Retraction.compare_frame",
+        "SmallEigenvalues.Retraction.det_variation",
+        "SmallEigenvalues.Retraction.integral_error",
+        "SmallEigenvalues.Retraction.volume_change",
+        "SmallEigenvalues.Retraction.energy_change",
+        "SmallEigenvalues.Retraction.transfer_integral",
+        "SmallEigenvalues.Retraction.cutoff_energy",
+        "SmallEigenvalues.Resolved.transfer_germ",
+        "SmallEigenvalues.Resolved.test_transfer",
+        "SmallEigenvalues.Resolved.retracted_energy",
+        "SmallEigenvalues.Resolved.retracted_volume",
+        "SmallEigenvalues.Resolved.positive_ball",
+        "SmallEigenvalues.Resolved.central_cost_bound",
+        "SmallEigenvalues.Transport.Panel.plateau",
+        "SmallEigenvalues.Resolved.trial_mass",
+        "SmallEigenvalues.Resolved.trial_disjoint",
+        "SmallEigenvalues.Resolved.trial_smooth",
+        "SmallEigenvalues.Resolved.panel_energy",
+        "SmallEigenvalues.Resolved.eventually_trial_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.upper_uniform",
+        "SmallEigenvalues.Degeneration.lower_eventually",
+        "SmallEigenvalues.Resolved.skoda",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Resolved.chart_skoda",
+        "SmallEigenvalues.ProductGraph.jacobian_bound",
+        "SmallEigenvalues.Scale.model_average",
+        "SmallEigenvalues.Scale.model_ratio",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.MetricFibre.lower",
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction"
+      ]
+    },
+    "SmallEigenvalues.fibre_volume": {
+      "body_local_count": 475,
+      "count": 59284,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.FibreVolume.constant",
+        "SmallEigenvalues.FibreVolume.assembled_derivative",
+        "SmallEigenvalues.FibreVolume.Patch.change_velocity",
+        "SmallEigenvalues.FibreVolume.Piece.first_variation",
+        "SmallEigenvalues.FibreVolume.cofactor_closed",
+        "SmallEigenvalues.FibreVolume.vertical_integral",
+        "SmallEigenvalues.MetricFibre.topPower_unique"
+      ]
+    },
+    "SmallEigenvalues.uniform_integrability_general": {
+      "body_local_count": 11563,
+      "count": 100172,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Degeneration.resolveFor",
+        "SmallEigenvalues.NormalizedPotential.corrected",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Scale.model_ratio",
+        "SmallEigenvalues.Scale.model_average",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.FibreVolume.constant",
+        "SmallEigenvalues.FibreVolume.assembled_derivative",
+        "SmallEigenvalues.FibreVolume.Patch.change_velocity",
+        "SmallEigenvalues.FibreVolume.Piece.first_variation",
+        "SmallEigenvalues.FibreVolume.cofactor_closed",
+        "SmallEigenvalues.FibreVolume.vertical_integral",
+        "SmallEigenvalues.MetricFibre.topPower_unique"
+      ]
+    },
+    "SmallEigenvalues.poincare": {
+      "body_local_count": 3459,
+      "count": 71104,
+      "excluded": [],
+      "required": [
+        "SmallEigenvalues.Spectral.variance",
+        "SmallEigenvalues.Spectral.attained",
+        "SmallEigenvalues.Spectral.Eigenbasis.le_of_orthogonal"
+      ]
+    },
+    "SmallEigenvalues.poincare_bounds": {
+      "body_local_count": 20331,
+      "count": 114991,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.poincare",
+        "SmallEigenvalues.Degeneration.upper_eventually",
+        "SmallEigenvalues.Resolved.select_normalized",
+        "SmallEigenvalues.Resolved.projection_open",
+        "SmallEigenvalues.Resolved.upper_from_flow",
+        "SmallEigenvalues.Resolved.choose_panels",
+        "SmallEigenvalues.Transport.Atlas.dual_positive",
+        "SmallEigenvalues.Transport.Atlas.horizontal_change",
+        "SmallEigenvalues.Transport.Atlas.horizontal_bounds",
+        "SmallEigenvalues.Transport.Atlas.Orbit.unique",
+        "SmallEigenvalues.Transport.Atlas.Flows.injective",
+        "SmallEigenvalues.Transport.Atlas.Flows.project",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.eventually_timeMap",
+        "SmallEigenvalues.Upper.Flow.TimeMap.back_bound",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Transport.Panel.eventually_motion",
+        "SmallEigenvalues.Transport.Panel.gradient_bound",
+        "SmallEigenvalues.Upper.Flow.displacement_time",
+        "SmallEigenvalues.Retraction.backward_differential",
+        "SmallEigenvalues.Retraction.transfer_close",
+        "SmallEigenvalues.Retraction.graph_close",
+        "SmallEigenvalues.Retraction.inverse_estimate",
+        "SmallEigenvalues.Retraction.compare_frame",
+        "SmallEigenvalues.Retraction.det_variation",
+        "SmallEigenvalues.Retraction.integral_error",
+        "SmallEigenvalues.Retraction.volume_change",
+        "SmallEigenvalues.Retraction.energy_change",
+        "SmallEigenvalues.Retraction.transfer_integral",
+        "SmallEigenvalues.Retraction.cutoff_energy",
+        "SmallEigenvalues.Resolved.transfer_germ",
+        "SmallEigenvalues.Resolved.test_transfer",
+        "SmallEigenvalues.Resolved.retracted_energy",
+        "SmallEigenvalues.Resolved.retracted_volume",
+        "SmallEigenvalues.Resolved.positive_ball",
+        "SmallEigenvalues.Resolved.central_cost_bound",
+        "SmallEigenvalues.Transport.Panel.plateau",
+        "SmallEigenvalues.Resolved.trial_mass",
+        "SmallEigenvalues.Resolved.trial_disjoint",
+        "SmallEigenvalues.Resolved.trial_smooth",
+        "SmallEigenvalues.Resolved.panel_energy",
+        "SmallEigenvalues.Resolved.eventually_trial_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.upper_uniform",
+        "SmallEigenvalues.Degeneration.lower_eventually",
+        "SmallEigenvalues.Resolved.skoda",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Resolved.chart_skoda",
+        "SmallEigenvalues.ProductGraph.jacobian_bound",
+        "SmallEigenvalues.Scale.model_average",
+        "SmallEigenvalues.Scale.model_ratio",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.MetricFibre.lower",
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction"
+      ]
+    },
+    "SmallEigenvalues.green_function": {
+      "body_local_count": 8878,
+      "count": 82501,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Green.Kernel.zero_mass",
+        "SmallEigenvalues.Green.Kernel.joint",
+        "SmallEigenvalues.Green.probes",
+        "SmallEigenvalues.Green.equicontinuity",
+        "SmallEigenvalues.Green.peak_weight",
+        "SmallEigenvalues.Green.Kernel.finite",
+        "SmallEigenvalues.Green.Kernel.defect",
+        "SmallEigenvalues.Poisson.Row.unique",
+        "interiorSchauderEstimate_all",
+        "SmallEigenvalues.Poisson.Control.limit",
+        "SmallEigenvalues.Poisson.Weak.unique",
+        "SmallEigenvalues.Poisson.approximate",
+        "SmallEigenvalues.Poisson.solve",
+        "CalabiYau.poissonSolvable_of_compact",
+        "SmallEigenvalues.SkodaMoment.poisson",
+        "CalabiYau.mongeAmpereSolvable_of_compact"
+      ]
+    },
+    "SmallEigenvalues.uniform_sobolev": {
+      "body_local_count": 1523,
+      "count": 67054,
+      "excluded": [
+        "SmallEigenvalues.Degeneration.moments",
+        "SmallEigenvalues.Poisson.Control.row_lower"
+      ],
+      "required": [
+        "SmallEigenvalues.MetricFibre.gradient_iff",
+        "SmallEigenvalues.Sobolev.uniform",
+        "SmallEigenvalues.Sobolev.Patch.local_sobolev",
+        "SmallEigenvalues.Sobolev.Ambient.volume_growth",
+        "SmallEigenvalues.Sobolev.density_lower",
+        "SmallEigenvalues.Sobolev.ImmersionAt.minimality",
+        "SmallEigenvalues.Sobolev.trace_bound",
+        "SmallEigenvalues.Sobolev.radial_laplace",
+        "SmallEigenvalues.Sobolev.Patch.mean",
+        "SmallEigenvalues.Sobolev.potential",
+        "SmallEigenvalues.Sobolev.sum_trunc",
+        "SmallEigenvalues.Sobolev.fraction_le",
+        "SmallEigenvalues.FibreVolume.constant"
+      ]
+    },
+    "SmallEigenvalues.uniform_moser": {
+      "body_local_count": 1556,
+      "count": 67216,
+      "excluded": [
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower"
+      ],
+      "required": [
+        "SmallEigenvalues.MetricFibre.sobolev",
+        "SmallEigenvalues.Moser.pointwise",
+        "SmallEigenvalues.Moser.recurrence",
+        "SmallEigenvalues.Moser.power_integral",
+        "SmallEigenvalues.Moser.iterate",
+        "SmallEigenvalues.Moser.supremum",
+        "SmallEigenvalues.Heat.uniform_square",
+        "SmallEigenvalues.Sobolev.uniform",
+        "SmallEigenvalues.Sobolev.Patch.local_sobolev",
+        "SmallEigenvalues.Sobolev.Ambient.volume_growth",
+        "SmallEigenvalues.Sobolev.density_lower",
+        "SmallEigenvalues.Sobolev.ImmersionAt.minimality",
+        "SmallEigenvalues.Sobolev.trace_bound",
+        "SmallEigenvalues.Sobolev.radial_laplace",
+        "SmallEigenvalues.Sobolev.Patch.mean",
+        "SmallEigenvalues.Sobolev.potential",
+        "SmallEigenvalues.Sobolev.sum_trunc",
+        "SmallEigenvalues.Sobolev.fraction_le",
+        "SmallEigenvalues.FibreVolume.constant"
+      ]
+    },
+    "SmallEigenvalues.uniform_spectral_gap": {
+      "body_local_count": 21235,
+      "count": 116539,
+      "excluded": [
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower"
+      ],
+      "required": [
+        "SmallEigenvalues.Gap.uniform",
+        "SmallEigenvalues.Gap.testing",
+        "SmallEigenvalues.Gap.modes",
+        "SmallEigenvalues.Gap.Sequence.survives",
+        "SmallEigenvalues.Gap.Sequence.propagate",
+        "SmallEigenvalues.Gap.singular_piece",
+        "SmallEigenvalues.Gap.Patch.variation",
+        "SmallEigenvalues.Degeneration.sheet_samples",
+        "SmallEigenvalues.Axis.weight_eq",
+        "SmallEigenvalues.Axis.Cylinder.nonzero",
+        "SmallEigenvalues.Moser.pointwise",
+        "SmallEigenvalues.Moser.recurrence",
+        "SmallEigenvalues.Moser.power_integral",
+        "SmallEigenvalues.Moser.iterate",
+        "SmallEigenvalues.Moser.supremum",
+        "SmallEigenvalues.Heat.uniform_square",
+        "SmallEigenvalues.Sobolev.uniform",
+        "SmallEigenvalues.Sobolev.Patch.local_sobolev",
+        "SmallEigenvalues.Sobolev.Ambient.volume_growth",
+        "SmallEigenvalues.Sobolev.density_lower",
+        "SmallEigenvalues.Sobolev.ImmersionAt.minimality",
+        "SmallEigenvalues.Sobolev.trace_bound",
+        "SmallEigenvalues.Sobolev.radial_laplace",
+        "SmallEigenvalues.Sobolev.Patch.mean",
+        "SmallEigenvalues.Sobolev.potential",
+        "SmallEigenvalues.Sobolev.sum_trunc",
+        "SmallEigenvalues.Sobolev.fraction_le",
+        "SmallEigenvalues.FibreVolume.constant"
+      ]
+    },
+    "SmallEigenvalues.green_split": {
+      "body_local_count": 21488,
+      "count": 116931,
+      "excluded": [
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower"
+      ],
+      "required": [
+        "SmallEigenvalues.Heat.of_gap",
+        "SmallEigenvalues.Heat.family",
+        "SmallEigenvalues.Degeneration.bounds",
+        "SmallEigenvalues.Heat.modes_parseval",
+        "SmallEigenvalues.Heat.low_bound",
+        "SmallEigenvalues.Heat.bounded_of_sobolev",
+        "SmallEigenvalues.Heat.nash",
+        "SmallEigenvalues.Heat.decay",
+        "SmallEigenvalues.Heat.diagonal_small",
+        "SmallEigenvalues.Heat.smoothing",
+        "SmallEigenvalues.Heat.contraction",
+        "SmallEigenvalues.Heat.Control.certify",
+        "SmallEigenvalues.Heat.Control.trace_bound",
+        "SmallEigenvalues.Heat.Control.majorant",
+        "SmallEigenvalues.Heat.Control.positive",
+        "SmallEigenvalues.Heat.Control.decomposition",
+        "SmallEigenvalues.Heat.Control.approximate",
+        "SmallEigenvalues.Heat.Control.off_diagonal",
+        "SmallEigenvalues.Heat.Control.abel",
+        "SmallEigenvalues.Heat.Control.paired",
+        "SmallEigenvalues.Heat.Control.distribution",
+        "SmallEigenvalues.Heat.Control.high_ae",
+        "SmallEigenvalues.Heat.Control.smooth_series",
+        "SmallEigenvalues.Heat.Control.smooth_majorant",
+        "SmallEigenvalues.Heat.Control.counting",
+        "SmallEigenvalues.Heat.Control.product_bound",
+        "SmallEigenvalues.Heat.Control.regularized_series",
+        "SmallEigenvalues.Heat.Control.short_integrable",
+        "SmallEigenvalues.Heat.Control.split_time",
+        "SmallEigenvalues.Heat.Control.truncated_lower",
+        "SmallEigenvalues.Heat.Control.short_lower",
+        "SmallEigenvalues.Heat.Control.bounded_at_one",
+        "SmallEigenvalues.Heat.first_bound",
+        "SmallEigenvalues.Heat.Control.long_lower",
+        "SmallEigenvalues.Heat.Control.diagonal_inequality",
+        "SmallEigenvalues.Heat.Control.kernel_derivative",
+        "le_gronwallBound_of_liminf_deriv_right_le",
+        "SmallEigenvalues.Heat.Control.cauchy_kernel",
+        "SmallEigenvalues.Heat.Control.exponential",
+        "SmallEigenvalues.Heat.Control.second_bound",
+        "SmallEigenvalues.Heat.Control.high_lower",
+        "SmallEigenvalues.uniform_spectral_gap",
+        "SmallEigenvalues.Gap.uniform",
+        "SmallEigenvalues.Gap.testing",
+        "SmallEigenvalues.Gap.modes",
+        "SmallEigenvalues.Gap.Sequence.survives",
+        "SmallEigenvalues.Gap.Sequence.propagate",
+        "SmallEigenvalues.Gap.singular_piece",
+        "SmallEigenvalues.Gap.Patch.variation",
+        "SmallEigenvalues.Degeneration.sheet_samples",
+        "SmallEigenvalues.Axis.weight_eq",
+        "SmallEigenvalues.Axis.Cylinder.nonzero",
+        "SmallEigenvalues.Moser.pointwise",
+        "SmallEigenvalues.Moser.recurrence",
+        "SmallEigenvalues.Moser.power_integral",
+        "SmallEigenvalues.Moser.iterate",
+        "SmallEigenvalues.Moser.supremum",
+        "SmallEigenvalues.Heat.uniform_square",
+        "SmallEigenvalues.Sobolev.uniform",
+        "SmallEigenvalues.Sobolev.Patch.local_sobolev",
+        "SmallEigenvalues.Sobolev.Ambient.volume_growth",
+        "SmallEigenvalues.Sobolev.density_lower",
+        "SmallEigenvalues.Sobolev.ImmersionAt.minimality",
+        "SmallEigenvalues.Sobolev.trace_bound",
+        "SmallEigenvalues.Sobolev.radial_laplace",
+        "SmallEigenvalues.Sobolev.Patch.mean",
+        "SmallEigenvalues.Sobolev.potential",
+        "SmallEigenvalues.Sobolev.sum_trunc",
+        "SmallEigenvalues.Sobolev.fraction_le",
+        "SmallEigenvalues.FibreVolume.constant"
+      ]
+    },
+    "SmallEigenvalues.green_lower": {
+      "body_local_count": 21489,
+      "count": 116932,
+      "excluded": [
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.green_split",
+        "SmallEigenvalues.Heat.of_gap",
+        "SmallEigenvalues.Heat.family",
+        "SmallEigenvalues.Degeneration.bounds",
+        "SmallEigenvalues.Heat.modes_parseval",
+        "SmallEigenvalues.Heat.low_bound",
+        "SmallEigenvalues.Heat.bounded_of_sobolev",
+        "SmallEigenvalues.Heat.nash",
+        "SmallEigenvalues.Heat.decay",
+        "SmallEigenvalues.Heat.diagonal_small",
+        "SmallEigenvalues.Heat.smoothing",
+        "SmallEigenvalues.Heat.contraction",
+        "SmallEigenvalues.Heat.Control.certify",
+        "SmallEigenvalues.Heat.Control.trace_bound",
+        "SmallEigenvalues.Heat.Control.majorant",
+        "SmallEigenvalues.Heat.Control.positive",
+        "SmallEigenvalues.Heat.Control.decomposition",
+        "SmallEigenvalues.Heat.Control.approximate",
+        "SmallEigenvalues.Heat.Control.off_diagonal",
+        "SmallEigenvalues.Heat.Control.abel",
+        "SmallEigenvalues.Heat.Control.paired",
+        "SmallEigenvalues.Heat.Control.distribution",
+        "SmallEigenvalues.Heat.Control.high_ae",
+        "SmallEigenvalues.Heat.Control.smooth_series",
+        "SmallEigenvalues.Heat.Control.smooth_majorant",
+        "SmallEigenvalues.Heat.Control.counting",
+        "SmallEigenvalues.Heat.Control.product_bound",
+        "SmallEigenvalues.Heat.Control.regularized_series",
+        "SmallEigenvalues.Heat.Control.short_integrable",
+        "SmallEigenvalues.Heat.Control.split_time",
+        "SmallEigenvalues.Heat.Control.truncated_lower",
+        "SmallEigenvalues.Heat.Control.short_lower",
+        "SmallEigenvalues.Heat.Control.bounded_at_one",
+        "SmallEigenvalues.Heat.first_bound",
+        "SmallEigenvalues.Heat.Control.long_lower",
+        "SmallEigenvalues.Heat.Control.diagonal_inequality",
+        "SmallEigenvalues.Heat.Control.kernel_derivative",
+        "le_gronwallBound_of_liminf_deriv_right_le",
+        "SmallEigenvalues.Heat.Control.cauchy_kernel",
+        "SmallEigenvalues.Heat.Control.exponential",
+        "SmallEigenvalues.Heat.Control.second_bound",
+        "SmallEigenvalues.Heat.Control.high_lower",
+        "SmallEigenvalues.uniform_spectral_gap",
+        "SmallEigenvalues.Gap.uniform",
+        "SmallEigenvalues.Gap.testing",
+        "SmallEigenvalues.Gap.modes",
+        "SmallEigenvalues.Gap.Sequence.survives",
+        "SmallEigenvalues.Gap.Sequence.propagate",
+        "SmallEigenvalues.Gap.singular_piece",
+        "SmallEigenvalues.Gap.Patch.variation",
+        "SmallEigenvalues.Degeneration.sheet_samples",
+        "SmallEigenvalues.Axis.weight_eq",
+        "SmallEigenvalues.Axis.Cylinder.nonzero",
+        "SmallEigenvalues.Moser.pointwise",
+        "SmallEigenvalues.Moser.recurrence",
+        "SmallEigenvalues.Moser.power_integral",
+        "SmallEigenvalues.Moser.iterate",
+        "SmallEigenvalues.Moser.supremum",
+        "SmallEigenvalues.Heat.uniform_square",
+        "SmallEigenvalues.Sobolev.uniform",
+        "SmallEigenvalues.Sobolev.Patch.local_sobolev",
+        "SmallEigenvalues.Sobolev.Ambient.volume_growth",
+        "SmallEigenvalues.Sobolev.density_lower",
+        "SmallEigenvalues.Sobolev.ImmersionAt.minimality",
+        "SmallEigenvalues.Sobolev.trace_bound",
+        "SmallEigenvalues.Sobolev.radial_laplace",
+        "SmallEigenvalues.Sobolev.Patch.mean",
+        "SmallEigenvalues.Sobolev.potential",
+        "SmallEigenvalues.Sobolev.sum_trunc",
+        "SmallEigenvalues.Sobolev.fraction_le",
+        "SmallEigenvalues.FibreVolume.constant",
+        "SmallEigenvalues.Degeneration.upper_eventually",
+        "SmallEigenvalues.Resolved.select_normalized",
+        "SmallEigenvalues.Resolved.projection_open",
+        "SmallEigenvalues.Resolved.upper_from_flow",
+        "SmallEigenvalues.Resolved.choose_panels",
+        "SmallEigenvalues.Transport.Atlas.dual_positive",
+        "SmallEigenvalues.Transport.Atlas.horizontal_change",
+        "SmallEigenvalues.Transport.Atlas.horizontal_bounds",
+        "SmallEigenvalues.Transport.Atlas.Orbit.unique",
+        "SmallEigenvalues.Transport.Atlas.Flows.injective",
+        "SmallEigenvalues.Transport.Atlas.Flows.project",
+        "SmallEigenvalues.Upper.Flow.exists_control",
+        "SmallEigenvalues.Upper.Flow.eventually_timeMap",
+        "SmallEigenvalues.Upper.Flow.TimeMap.back_bound",
+        "SmallEigenvalues.Upper.Flow.Field.differential_bound",
+        "SmallEigenvalues.Transport.Panel.eventually_motion",
+        "SmallEigenvalues.Transport.Panel.gradient_bound",
+        "SmallEigenvalues.Upper.Flow.displacement_time",
+        "SmallEigenvalues.Retraction.backward_differential",
+        "SmallEigenvalues.Retraction.transfer_close",
+        "SmallEigenvalues.Retraction.graph_close",
+        "SmallEigenvalues.Retraction.inverse_estimate",
+        "SmallEigenvalues.Retraction.compare_frame",
+        "SmallEigenvalues.Retraction.det_variation",
+        "SmallEigenvalues.Retraction.integral_error",
+        "SmallEigenvalues.Retraction.volume_change",
+        "SmallEigenvalues.Retraction.energy_change",
+        "SmallEigenvalues.Retraction.transfer_integral",
+        "SmallEigenvalues.Retraction.cutoff_energy",
+        "SmallEigenvalues.Resolved.transfer_germ",
+        "SmallEigenvalues.Resolved.test_transfer",
+        "SmallEigenvalues.Resolved.retracted_energy",
+        "SmallEigenvalues.Resolved.retracted_volume",
+        "SmallEigenvalues.Resolved.positive_ball",
+        "SmallEigenvalues.Resolved.central_cost_bound",
+        "SmallEigenvalues.Transport.Panel.plateau",
+        "SmallEigenvalues.Resolved.trial_mass",
+        "SmallEigenvalues.Resolved.trial_disjoint",
+        "SmallEigenvalues.Resolved.trial_smooth",
+        "SmallEigenvalues.Resolved.panel_energy",
+        "SmallEigenvalues.Resolved.eventually_trial_energy",
+        "SmallEigenvalues.Upper.disc_majorant_sq",
+        "SmallEigenvalues.upper_uniform",
+        "SmallEigenvalues.Degeneration.lower_eventually",
+        "SmallEigenvalues.Resolved.skoda",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Resolved.chart_skoda",
+        "SmallEigenvalues.ProductGraph.jacobian_bound",
+        "SmallEigenvalues.Scale.model_average",
+        "SmallEigenvalues.Scale.model_ratio",
+        "SmallEigenvalues.Scale.coordinate_ratio",
+        "SmallEigenvalues.Scale.log_average",
+        "SmallEigenvalues.Scale.change_average",
+        "SmallEigenvalues.Scale.sum_grid",
+        "SmallEigenvalues.MetricFibre.lower",
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Spectral.positive_eigenfunction"
+      ]
+    },
+    "SmallEigenvalues.green_lower_via_poisson": {
+      "body_local_count": 19481,
+      "count": 113483,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.Poisson.Control.one_sided",
+        "SmallEigenvalues.Poisson.Control.l1",
+        "SmallEigenvalues.Poisson.Control.peak",
+        "SmallEigenvalues.Poisson.Control.limit",
+        "SmallEigenvalues.Poisson.Weak.unique",
+        "SmallEigenvalues.Poisson.approximate",
+        "SmallEigenvalues.Poisson.solve",
+        "CalabiYau.poissonSolvable_of_compact",
+        "SmallEigenvalues.SkodaMoment.poisson",
+        "CalabiYau.mongeAmpereSolvable_of_compact",
+        "SmallEigenvalues.Degeneration.moments",
+        "SmallEigenvalues.FibreVolume.constant",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Scale.sum_grid"
+      ]
+    },
+    "SmallEigenvalues.psh_mean": {
+      "body_local_count": 21776,
+      "count": 117322,
+      "excluded": [
+        "SmallEigenvalues.psh_mean_via_moments",
+        "SmallEigenvalues.RelativePsh.estimate",
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.psh_mean_of_green",
+        "SmallEigenvalues.MetricFibre.cut_mean",
+        "SmallEigenvalues.LeviBound.uniform",
+        "SmallEigenvalues.RelativePsh.center",
+        "SmallEigenvalues.PSH.limit",
+        "SmallEigenvalues.PSH.remove_cut",
+        "SmallEigenvalues.PSH.local_bounds",
+        "SmallEigenvalues.PSH.cut_corrected",
+        "SmallEigenvalues.PSH.cut_integrable",
+        "SmallEigenvalues.PSH.LocalBounds.green",
+        "SmallEigenvalues.PSH.barrier",
+        "SmallEigenvalues.PSH.LocalBounds.trace",
+        "SmallEigenvalues.PSH.LocalBounds.pointwise",
+        "SmallEigenvalues.PSH.Patch.trace",
+        "SmallEigenvalues.PSH.Patch.weak",
+        "SmallEigenvalues.PSH.levi_mollified",
+        "SmallEigenvalues.PSH.smooth_ae",
+        "SmallEigenvalues.PSH.tested_le",
+        "SmallEigenvalues.green_lower",
+        "SmallEigenvalues.green_function",
+        "SmallEigenvalues.Green.extend_lower"
+      ]
+    },
+    "SmallEigenvalues.psh_mean_via_moments": {
+      "body_local_count": 11671,
+      "count": 100747,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.LeviBound.uniform",
+        "SmallEigenvalues.RelativePsh.normalize",
+        "SmallEigenvalues.RelativePsh.estimate",
+        "SmallEigenvalues.LogTest.rescale",
+        "SmallEigenvalues.Degeneration.moments",
+        "SmallEigenvalues.FibreVolume.constant",
+        "SmallEigenvalues.Resolved.moment",
+        "SmallEigenvalues.Scale.sum_grid"
+      ]
+    },
+    "SmallEigenvalues.poisson_estimate": {
+      "body_local_count": 21656,
+      "count": 117126,
+      "excluded": [
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.poisson_of_green",
+        "SmallEigenvalues.Green.shifted_abs",
+        "SmallEigenvalues.Green.shifted_lower",
+        "SmallEigenvalues.MetricFibre.weak_iff",
+        "SmallEigenvalues.green_lower",
+        "SmallEigenvalues.green_function",
+        "SmallEigenvalues.Green.extend_lower"
+      ]
+    },
+    "SmallEigenvalues.vanishing_spectrum": {
+      "body_local_count": 21242,
+      "count": 116546,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Degeneration.bounds",
+        "SmallEigenvalues.uniform_spectral_gap",
+        "UniformSkoda.tendsto_logLength"
+      ]
+    },
+    "SmallEigenvalues.uniform_poincare": {
+      "body_local_count": 21260,
+      "count": 116567,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.poincare",
+        "SmallEigenvalues.uniform_spectral_gap",
+        "SmallEigenvalues.MetricFibre.gradient_iff",
+        "KahlerForm.integral_mul_laplacian_self"
+      ]
+    },
+    "SmallEigenvalues.uniform_green": {
+      "body_local_count": 21489,
+      "count": 116932,
+      "excluded": [
+        "SmallEigenvalues.green_lower",
+        "SmallEigenvalues.poisson_estimate",
+        "SmallEigenvalues.psh_mean",
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.green_split"
+      ]
+    },
+    "SmallEigenvalues.uniform_psh_mean": {
+      "body_local_count": 21775,
+      "count": 117290,
+      "excluded": [
+        "SmallEigenvalues.green_lower",
+        "SmallEigenvalues.poisson_estimate",
+        "SmallEigenvalues.psh_mean",
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.uniform_green",
+        "SmallEigenvalues.psh_mean_of_green"
+      ]
+    },
+    "SmallEigenvalues.uniform_poisson": {
+      "body_local_count": 21656,
+      "count": 117126,
+      "excluded": [
+        "SmallEigenvalues.green_lower",
+        "SmallEigenvalues.poisson_estimate",
+        "SmallEigenvalues.psh_mean",
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.uniform_green",
+        "SmallEigenvalues.poisson_of_green"
+      ]
+    },
+    "SmallEigenvalues.poisson_sharp": {
+      "body_local_count": 20337,
+      "count": 114997,
+      "excluded": [
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.Degeneration.bounds",
+        "SmallEigenvalues.inverse_mode",
+        "SmallEigenvalues.Spectral.positive_eigenfunction"
+      ]
+    },
+    "SmallEigenvalues.green_sharp": {
+      "body_local_count": 20667,
+      "count": 115633,
+      "excluded": [
+        "SmallEigenvalues.green_lower",
+        "SmallEigenvalues.poisson_estimate",
+        "SmallEigenvalues.psh_mean",
+        "SmallEigenvalues.green_lower_via_poisson",
+        "SmallEigenvalues.Poisson.Control.row_lower",
+        "SmallEigenvalues.uniformSkoda_inducedVolume",
+        "SmallEigenvalues.GraphPiece.integral_le"
+      ],
+      "required": [
+        "SmallEigenvalues.poisson_sharp",
+        "SmallEigenvalues.poisson_of_green"
+      ]
+    }
+  }
+}

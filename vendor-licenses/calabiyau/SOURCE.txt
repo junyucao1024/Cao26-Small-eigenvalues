@@ -1,0 +1,33 @@
+Source: https://github.com/wxkj99/calabi-yau
+Commit: 91b1ddf000c7028bc42ae6102eba0e2042eb37ff
+Pinned tree: https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff
+License: Apache-2.0 (LICENSE and NOTICE)
+Upstream toolchain: leanprover/lean4:v4.34.1
+Upstream mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
+Downstream toolchain: leanprover/lean4:v4.37.1
+Downstream mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+The project uses 832 modules under vendor/CalabiYau and the existence
+argument from Comparator/Assembly.lean. The Assembly excerpt keeps
+mongeAmpereSolvable_of_compact, including the global analytic estimates.
+The separate uniqueness and Ricci-flat metric constructions, the compact
+dd-bar lemma and the upstream Comparator challenge are omitted.
+
+The port adapts imports, module visibility,
+definitions, proofs and tactic invocations to the pinned versions.
+Geometry/Manifold/Tensor/Alternating/Wedge.lean was split into
+Wedge/Permutation.lean, Wedge/Product.lean and Wedge.lean.
+Analysis/Parabolic/Euclidean/HeatPotential/Schauder.lean was split into
+Schauder/Space.lean, Schauder/Time.lean and Schauder.lean.
+
+In MongeAmpere/Continuity/Openness/LaplacianInverse/GlobalSchauder/
+LocalEstimate.lean three local results were made public for the Green
+function estimates. Their proofs are unchanged by this visibility edit.
+
+See ../sources.json for the file map and SHA-256 hashes. The source headers,
+NOTICE and licenses/ preserve the intermediate differential-geometry
+and DeGiorgi provenance.
+
+The imports of Elliptic/Coefficients, Euclidean/Poincare/Ball,
+Euclidean/W1p/WeakDerivative and Euclidean/Embedding/GagliardoNirenberg
+under Analysis now list the Mathlib dependencies used by the proofs.

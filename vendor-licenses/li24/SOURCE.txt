@@ -1,0 +1,32 @@
+Source: https://github.com/junyucao1024/Li24-Uniform-Skoda-integrability
+Commit: e34be0c84cab85c050371a1969b6d7533286ceda
+Pinned tree: https://github.com/junyucao1024/Li24-Uniform-Skoda-integrability/tree/e34be0c84cab85c050371a1969b6d7533286ceda
+Author of the formalization: Junyu Cao
+License: Apache-2.0 (LICENSE and NOTICE)
+Lean: leanprover/lean4:v4.37.1
+Mathlib: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+Mathematical reference: Yang Li, Uniform Skoda integrability and Calabi–Yau
+degeneration, Analysis & PDE 17 (2024), 2247–2256.
+https://doi.org/10.2140/apde.2024.17.2247
+
+The files under vendor/UniformSkoda use the logarithmic charts, local
+Skoda estimates, analytic resolution and change of variables from Li24.
+The pinned revision provides the reference bytes for upstream.json.
+The paths in ../sources.json are relative to the repository root.
+There are 181 upstream files and 182 local modules. The inventory records
+each original digest and, for adapted files, the local digest.
+
+The source of TestFunction/DivisorUnit.lean is DivisorTransition.lean.
+Orbifold/Hyperplane.lean comes from Orbifold/Germ.lean. The imports
+reflect those splits. Snc/FibrePotential.lean includes the disc-test
+congruence lemma from Forms/FSPoleLog.lean. The local port narrows
+the Kähler imports and adjusts the graph dimension argument.
+The files for coordinate pullback, resolution and logarithmic scales
+retain earlier proofs and interfaces used by SmallEigenvalues.
+The local source headers and ../sources.json identify these adaptations.
+
+The audit and resource tools adapt the Li24 scripts for this project's
+30 targets, auxiliary proofs and package configuration. See scripts/
+in the pinned tree for ProofCheck.lean, check.py, paths.py, limited.py
+and compare.py. The original sources of the separately distributed
+analysis and resolution modules are listed in the other SOURCE.txt files.

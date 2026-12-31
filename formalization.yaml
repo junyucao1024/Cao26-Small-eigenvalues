@@ -1,0 +1,283 @@
+version: "v0.4"
+project:
+  name: "Cao26-Small-eigenvalues"
+  description: >-
+    Lean formalization of logarithmic bounds for the small eigenvalues
+    of the induced complex Laplacian on degenerating compact Kähler manifolds.
+    The comparison also covers rescaled Skoda integrability, the uniform
+    Sobolev inequality, the gap above the vanishing spectrum, Green kernels
+    and estimates for the Poisson equation.
+  authors: ["Junyu Cao"]
+  responsible_maintainers: ["Junyu Cao"]
+  license: "Apache-2.0"
+repository:
+  role: "substantive-development"
+classification:
+  arxiv: ["math.DG", "math.CV"]
+  msc2020: ["58J50", "35P15", "32Q15", "14D06", "32W20", "32U05", "53C55"]
+sources:
+  - title: "Asymptotics of small eigenvalues on degenerations of Kähler manifolds"
+    authors: ["Junyu Cao"]
+    type: "preprint"
+    id: "arXiv:2605.08023"
+    location: "https://arxiv.org/abs/2605.08023"
+    relationship: "formalizes"
+    note: >-
+      Theorems 0.2, 0.3 and 0.4, Proposition 1.1 and the applications
+      in Section 3.A. The alignment distinguishes consequences and
+      auxiliary results from the numbered theorems.
+  - title: "The Archimedean height pairing for differential forms on degeneration of Riemann surfaces"
+    authors: ["Junyu Cao"]
+    type: "preprint"
+    id: "arXiv:2603.04802"
+    location: "https://arxiv.org/abs/2603.04802"
+    relationship: "adapts"
+    note: "High-frequency heat-kernel argument of Proposition 3.6 in arbitrary positive dimension."
+  - title: "Uniform Skoda integrability and Calabi–Yau degeneration"
+    authors: ["Yang Li"]
+    type: "article"
+    id: "doi:10.2140/apde.2024.17.2247"
+    location: "https://doi.org/10.2140/apde.2024.17.2247"
+    relationship: "adapts"
+    note: "Section 2 and local estimates on logarithmic scales."
+  - title: "Degeneration of Riemann surfaces and small eigenvalues of the Laplacian"
+    authors: ["Xianzhe Dai", "Ken-Ichi Yoshikawa"]
+    id: "arXiv:2509.06151"
+    location: "https://arxiv.org/abs/2509.06151"
+    relationship: "adapts"
+    note: "Horizontal flow and Dirichlet estimates."
+  - title: "Degeneration of algebraic manifolds and the spectrum of Laplacian"
+    authors: ["Ken-Ichi Yoshikawa"]
+    id: "doi:10.1017/S002776300000622X"
+    relationship: "adapts"
+    note: "Compactness at zero energy for the positive gap after the small spectrum."
+  - title: "Adiabatic limits of Ricci-flat Kahler metrics"
+    authors: ["Valentino Tosatti"]
+    id: "arXiv:0905.4718"
+    relationship: "background"
+    note: "Lemma 3.2 on the Sobolev constant."
+  - title: "Families of singular Kähler-Einstein metrics"
+    authors: ["Eleonora Di Nezza", "Vincent Guedj", "Henri Guenancia"]
+    id: "arXiv:2003.08178"
+    relationship: "background"
+    note: "Proposition 3.8 on the Sobolev constant."
+  - title: "Kähler families of Green’s functions"
+    authors: ["Vincent Guedj", "Tat Dat Tô"]
+    id: "doi:10.5802/jep.291"
+    relationship: "background"
+  - title: "Heat kernel estimates and lower bound of eigenvalues"
+    authors: ["Shiu-Yuen Cheng", "Peter Li"]
+    id: "doi:10.1007/BF02566216"
+    relationship: "background"
+  - title: "Upper bounds for symmetric Markov transition functions"
+    authors: ["E. A. Carlen", "S. Kusuoka", "D. W. Stroock"]
+    location: "https://www.numdam.org/item/AIHPB_1987__23_S2_245_0/"
+    relationship: "background"
+related_formalizations:
+  - id: "https://github.com/junyucao1024/Li24-Uniform-Skoda-integrability/tree/e34be0c84cab85c050371a1969b6d7533286ceda"
+    relationship: "adapts"
+    note: "Logarithmic charts, local Skoda estimates, analytic reduction and changes of variables. See vendor-licenses/li24/SOURCE.txt."
+  - id: "https://github.com/wxkj99/calabi-yau/tree/91b1ddf000c7028bc42ae6102eba0e2042eb37ff"
+    relationship: "adapts"
+    note: "Kähler geometry, scalar spectral theory, elliptic estimates and the Monge-Ampère theorem."
+  - id: "https://github.com/resolutionorg/hironaka/tree/044d89c9455859446fc5e986667319f910e15f4b"
+    relationship: "adapts"
+    note: "Analytic principalization."
+  - id: "https://github.com/TauCetiProject/TauCeti/tree/a02847bdf0813dc023556012e50e2688e974750e"
+    relationship: "builds-on"
+    note: "Manifold theory, holomorphic functions and functional analysis."
+  - id: "https://github.com/MingchenXia/pshd-lean/tree/0f659d78f788b34592f4df1d951174ecdc3d88e4"
+    relationship: "adapts"
+    note: "Plurisubharmonic functions and holomorphic disc tests."
+  - id: "https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a"
+    relationship: "adapts"
+    note: "Planar potential theory for the local Skoda estimate."
+status:
+  scope: >-
+    The 30 Comparator targets include the main spectral bounds, their
+    analytic and geometric inputs, and consequences for the Green kernel
+    and Poisson equation. The counts refer to the Solution proofs.
+    Challenge.lean contains one placeholder per independent statement.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["Classical.choice", "Quot.sound", "propext"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.37.1, Lake, Mathlib, Tau Ceti, proof dependency checks and Comparator with Lean's default kernel."
+      prompting_notes: >-
+        Follow the paper's lower and upper bound arguments. Compare
+        volumes on logarithmic scales, construct test functions by
+        horizontal flow and split the heat kernel at the spectral gap.
+  spend_usd: "not tracked"
+  notes: >-
+    Junyu Cao directed the formalization. Codex implemented Lean proofs,
+    adapted library code and ran local checks.
+fidelity:
+  divergences: >-
+    Local Kähler potentials encode the metric. A smooth central fibre
+    is allowed. The normalization is represented by graphs of bounded
+    holomorphic sections. The proof uses quotient charts after resolution.
+    It proves the spectral gap above the vanishing modes. Convergence of
+    the full positive spectrum and the discussions in Sections 3.B and
+    3.C lie outside the scope of the formalization. The Green kernel uses
+    an off-diagonal heat limit and a series tested against smooth functions.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Local statement, axiom and proof dependency checks. No independent human review is claimed."
+alignment:
+  namespace: "SmallEigenvalues"
+  statements:
+    - source: "Proposition 1.1, reduced SNC case"
+      lean: "SmallEigenvalues.uniform_integrability"
+      module: "Solution"
+      status: "proved"
+      note: "Give a uniform exponential moment bound on a reduced normal crossings family."
+    - source: "Theorems 0.2–0.4, reduced SNC case"
+      lean: "SmallEigenvalues.small_eigenvalues_snc"
+      module: "Solution"
+      status: "proved"
+      note: "Derive both bounds near zero in terms of the labelled components."
+    - source: "Introduction, normalization and component count"
+      lean: "SmallEigenvalues.normalization_count"
+      module: "Solution"
+      status: "proved"
+      note: "Determine the local multiplicities and prove finiteness and nonemptiness of the normalized component set."
+    - source: "Introduction, spectral conventions"
+      lean: "SmallEigenvalues.fibre_spectrum"
+      module: "Solution"
+      status: "proved"
+      note: "Realize the ordered spectrum with multiplicity by real eigenfunctions on each smooth fibre."
+    - source: "Theorem 0.2 (Theorem 1.13)"
+      lean: "SmallEigenvalues.small_eigenvalues_lower"
+      module: "Solution"
+      status: "proved"
+      note: "Bound the first positive eigenvalue from below near zero for arbitrary central fibres."
+    - source: "Theorem 0.3 (Theorem 2.3)"
+      lean: "SmallEigenvalues.small_eigenvalues_upper"
+      module: "Solution"
+      status: "proved"
+      note: "For N at least two, bound the first N−1 positive eigenvalues from above near zero."
+    - source: "Theorem 0.4"
+      lean: "SmallEigenvalues.small_eigenvalues"
+      module: "Solution"
+      status: "proved"
+      note: "Give two-sided bounds of order 1/|log |s|| for the small spectrum throughout the punctured closed disc of radius 1/2."
+    - source: "Introduction, component count comparison"
+      lean: "SmallEigenvalues.normalization_comparison"
+      module: "Solution"
+      status: "proved"
+      note: "Bound the normalized count between the original count and its product with the base change degree."
+    - source: "Introduction, reduced central fibre"
+      lean: "SmallEigenvalues.normalization_reduced"
+      module: "Solution"
+      status: "proved"
+      note: "Identify the component counts when every multiplicity is one."
+    - source: "Consequence of Theorem 0.4"
+      lean: "SmallEigenvalues.small_eigenvalues_of_reducible"
+      module: "Solution"
+      status: "proved"
+      note: "Deduce the two-sided bounds from reducibility before normalization."
+    - source: "Proposition 1.1, volume normalization"
+      lean: "SmallEigenvalues.fibre_volume"
+      module: "Solution"
+      status: "proved"
+      note: "Construct the top power measure and prove that its positive finite mass is constant on the punctured disc."
+    - source: "Proposition 1.1"
+      lean: "SmallEigenvalues.uniform_integrability_general"
+      module: "Solution"
+      status: "proved"
+      note: "Prove the rescaled Skoda bound for relative semipositive forms on a general degeneration."
+    - source: "Section 3.A, Poincaré inequality"
+      lean: "SmallEigenvalues.poincare"
+      module: "Solution"
+      status: "proved"
+      note: "Identify the optimal constant on one fibre in the complex Laplacian convention."
+    - source: "Section 3.A, equation (3.1)"
+      lean: "SmallEigenvalues.poincare_bounds"
+      module: "Solution"
+      status: "proved"
+      note: "Give a logarithmic upper bound and a matching example when N is at least two."
+    - source: "Section 3.A, Green kernel"
+      lean: "SmallEigenvalues.green_function"
+      module: "Solution"
+      status: "proved"
+      note: "Construct the normalized symmetric kernel and establish the representation and uniqueness of weak Poisson solutions."
+    - source: "Proof of Proposition 3.1"
+      lean: "SmallEigenvalues.uniform_sobolev"
+      module: "Solution"
+      status: "proved"
+      note: "Prove a uniform Sobolev inequality with a zeroth order term."
+    - source: "Proof of Proposition 3.1"
+      lean: "SmallEigenvalues.uniform_moser"
+      module: "Solution"
+      status: "proved"
+      note: "Use Moser iteration to bound normalized eigenfunctions of bounded frequency."
+    - source: "Introduction, zero-energy consequence of Theorem 0.1"
+      lean: "SmallEigenvalues.uniform_spectral_gap"
+      module: "Solution"
+      status: "proved"
+      note: "Prove a uniform positive lower bound for the eigenvalue at index N."
+    - source: "Proof of Proposition 3.1"
+      lean: "SmallEigenvalues.green_split"
+      module: "Solution"
+      status: "proved"
+      note: "Split at index N and at time one. Identify the regularized high-frequency kernel by testing against smooth functions."
+    - source: "Proposition 3.1"
+      lean: "SmallEigenvalues.green_lower"
+      module: "Solution"
+      status: "proved"
+      note: "Bound the Green function from below off the diagonal by a negative multiple of the logarithmic length."
+    - source: "Proposition 3.2"
+      lean: "SmallEigenvalues.psh_mean"
+      module: "Solution"
+      status: "proved"
+      note: "Estimate the mean relative to the supremum of a relative plurisubharmonic function, allowing poles."
+    - source: "Proposition 3.5"
+      lean: "SmallEigenvalues.poisson_estimate"
+      module: "Solution"
+      status: "proved"
+      note: "For continuous mean-zero data on each fibre, prove existence, uniqueness and a logarithmic supremum estimate."
+    - source: "Alternative proof of Proposition 3.1"
+      lean: "SmallEigenvalues.green_lower_via_poisson"
+      module: "Solution"
+      status: "proved"
+      note: "Recover the Green lower bound from a Poisson estimate."
+    - source: "Introduction, vanishing spectrum"
+      lean: "SmallEigenvalues.vanishing_spectrum"
+      module: "Solution"
+      status: "proved"
+      note: "Show that precisely the modes with index less than N tend to zero, including the constant mode."
+    - source: "Section 3.A, consequence for N = 1"
+      lean: "SmallEigenvalues.uniform_poincare"
+      module: "Solution"
+      status: "proved"
+      note: "Obtain a uniform Poincaré inequality when only the constant mode tends to zero."
+    - source: "Proposition 3.1, consequence for N = 1"
+      lean: "SmallEigenvalues.uniform_green"
+      module: "Solution"
+      status: "proved"
+      note: "Remove the logarithmic loss in the off-diagonal Green lower bound."
+    - source: "Remark 3.3, extension to N = 1"
+      lean: "SmallEigenvalues.uniform_psh_mean"
+      module: "Solution"
+      status: "proved"
+      note: "Bound the deficit of the mean uniformly when the normalized central fibre has one component."
+    - source: "Proposition 3.5, consequence for N = 1"
+      lean: "SmallEigenvalues.uniform_poisson"
+      module: "Solution"
+      status: "proved"
+      note: "Give a uniform supremum estimate on the mean-zero Poisson solution operator."
+    - source: "Sharpness of Proposition 3.5 for N ≥ 2"
+      lean: "SmallEigenvalues.poisson_sharp"
+      module: "Solution"
+      status: "proved"
+      note: "Use a low eigenfunction to exhibit a logarithmic lower bound on the operator norm."
+    - source: "Sharpness of Proposition 3.1 for N ≥ 2"
+      lean: "SmallEigenvalues.green_sharp"
+      module: "Solution"
+      status: "proved"
+      note: "Deduce a matching logarithmic obstruction to a better Green lower bound."

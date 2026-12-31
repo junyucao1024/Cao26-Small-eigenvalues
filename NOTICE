@@ -1,0 +1,44 @@
+SmallEigenvalues
+
+Copyright (c) 2026 Junyu Cao
+
+The Apache License, Version 2.0 (LICENSE) covers the original contributions
+to this repository. Junyu Cao's preprint, Asymptotics of small eigenvalues
+on degenerations of Kähler manifolds, is distributed separately at
+https://arxiv.org/abs/2605.08023.
+
+Third-party sources retain their copyrights and license terms. The source
+records in vendor-licenses identify upstream revisions and changes.
+See vendor-licenses/sources.json for the file inventory.
+
+UniformSkoda
+Copyright (c) 2026 Junyu Cao
+https://github.com/junyucao1024/Li24-Uniform-Skoda-integrability/tree/e34be0c84cab85c050371a1969b6d7533286ceda
+Apache License, Version 2.0 (vendor-licenses/li24/LICENSE)
+See vendor-licenses/li24/NOTICE and SOURCE.txt for the subset of the
+formalization of Yang Li's paper and the adapted verification tools.
+
+Calabi-Yau Lean formalization
+Copyright 2026 Qiuzhen College, Tsinghua University
+Authors: Jiatong Yang, Jinfeng Xu
+https://github.com/wxkj99/calabi-yau
+See vendor-licenses/calabiyau/LICENSE and vendor-licenses/calabiyau/NOTICE.
+The licenses subdirectory preserves the differential-geometry and
+DeGiorgi notices and modification history.
+
+Hironaka, Copyright 2026 Resolution
+https://github.com/resolutionorg/hironaka
+See vendor-licenses/hironaka for the license and source record.
+
+pshd-lean, Mingchen Xia
+https://github.com/MingchenXia/pshd-lean
+See vendor-licenses/pshd-lean for the license and source record.
+
+OpenAI, math
+https://github.com/openai/math
+See vendor-licenses/openai-math for the license and source record.
+
+PalomarTemplate, PalomarRegistry contributors
+https://github.com/PalomarRegistry/PalomarTemplate
+The Lean source scanner and metadata validator adapt PalomarTemplate.
+See vendor-licenses/palomar-template for the license and source record.

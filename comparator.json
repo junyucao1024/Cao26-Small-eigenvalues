@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SmallEigenvalues.uniform_integrability",
+    "SmallEigenvalues.small_eigenvalues_snc",
+    "SmallEigenvalues.normalization_count",
+    "SmallEigenvalues.fibre_spectrum",
+    "SmallEigenvalues.small_eigenvalues_lower",
+    "SmallEigenvalues.small_eigenvalues_upper",
+    "SmallEigenvalues.small_eigenvalues",
+    "SmallEigenvalues.normalization_comparison",
+    "SmallEigenvalues.normalization_reduced",
+    "SmallEigenvalues.small_eigenvalues_of_reducible",
+    "SmallEigenvalues.fibre_volume",
+    "SmallEigenvalues.uniform_integrability_general",
+    "SmallEigenvalues.poincare",
+    "SmallEigenvalues.poincare_bounds",
+    "SmallEigenvalues.green_function",
+    "SmallEigenvalues.uniform_sobolev",
+    "SmallEigenvalues.uniform_moser",
+    "SmallEigenvalues.uniform_spectral_gap",
+    "SmallEigenvalues.green_split",
+    "SmallEigenvalues.green_lower",
+    "SmallEigenvalues.psh_mean",
+    "SmallEigenvalues.poisson_estimate",
+    "SmallEigenvalues.green_lower_via_poisson",
+    "SmallEigenvalues.vanishing_spectrum",
+    "SmallEigenvalues.uniform_poincare",
+    "SmallEigenvalues.uniform_green",
+    "SmallEigenvalues.uniform_psh_mean",
+    "SmallEigenvalues.uniform_poisson",
+    "SmallEigenvalues.poisson_sharp",
+    "SmallEigenvalues.green_sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
